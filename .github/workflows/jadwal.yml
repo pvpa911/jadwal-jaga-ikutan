@@ -1,0 +1,60 @@
+name: Jadwal IPD
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [semua, jadwal, kontak, deploy]
+        default: semua
+        description: Data yang diperbarui
+  schedule:
+    - cron: '3 17,23,5,11 * * *'
+    - cron: '4 2 * * 0'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: ipd-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sinkronisasi
+        if: inputs.mode != 'deploy'
+        env:
+          MODE: ${{ inputs.mode || (github.event.schedule == '4 2 * * 0' && 'kontak' || 'jadwal') }}
+        run: |
+          node sync.mjs "$MODE"
+          git config user.name github-actions[bot]
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Sinkronisasi $MODE WIB"
+            git push origin HEAD:main
+          fi
+      - run: |
+          node --check app.js
+          node --check sync.mjs
+          mkdir public
+          cp index.html style.css app.js data.json sources.json public/
+          version=$(git rev-parse --short HEAD)
+          sed -i "s/style.css/style.css?v=$version/;s/app.js/app.js?v=$version/" public/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - id: pages
+        uses: actions/deploy-pages@v4
