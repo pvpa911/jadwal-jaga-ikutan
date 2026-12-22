@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0a4145">
+<title>Jadwal Jaga Ikutan IPD · FKUI–RSCM</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%23a4efd6'/%3E%3Cpath d='M10 17q0-4 4-4h20q4 0 4 4v17q0 4-4 4H14q-4 0-4-4zm0 4h28M17 10v6m14-6v6M20 29h8m-4-4v8' stroke='%23104946' fill='none' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap top">
+<svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#a4efd6"/><path d="M10 17q0-4 4-4h20q4 0 4 4v17q0 4-4 4H14q-4 0-4-4zm0 4h28M17 10v6m14-6v6M20 29h8m-4-4v8" stroke="#104946" fill="none" stroke-width="2.6" stroke-linecap="round"/></svg>
+<div><small>PPDS IPD &nbsp; / &nbsp; FKUI–RSCM</small><h1>Jadwal Jaga Ikutan IPD</h1></div>
+<div class="now"><strong id="clock"></strong><div id="date"></div></div>
+<button id="theme" aria-label="Ganti tema"></button>
+</div></header>
+<main class="wrap">
+<details id="news"><summary><b>Pengumuman</b> <span id="badge"></span><span id="updated"></span></summary><div id="notice"></div></details>
+<div id="tools">
+<div class="fields">
+<label class="identity">Saya<input type="search" id="me" placeholder="Ketik nama panggilan" autocomplete="off" list="names"><datalist id="names"></datalist></label>
+<label>Nama di Pesan<input id="sender" autocomplete="off" placeholder="Nama untuk WhatsApp"></label>
+</div>
+<div class="fields filters">
+<label class="search">Cari Petugas<input type="search" id="query" placeholder="Nama atau posisi"></label>
+<button id="mine" aria-pressed="false" disabled>Shift saya saja</button>
+<button id="today">Hari ini</button>
+</div>
+<div id="hint" role="status"></div>
+<nav aria-label="Pilih tanggal"><button id="prev" aria-label="Tanggal sebelumnya">‹</button><div id="rail"></div><button id="next" aria-label="Tanggal berikutnya">›</button></nav>
+</div>
+<section id="list" aria-label="Daftar shift" tabindex="0">Memuat jadwal…</section>
+<footer><h3>Sumber jadwal & kontak</h3><div id="refs"></div><p id="sync"></p><p>Dikelola oleh Dika (Medivera). Kode dasar oleh Gilbert Lazarus.</p></footer>
+</main>
+<script type="module" src="app.js"></script></html>

@@ -1,0 +1,50 @@
+{
+  "year": 2026,
+  "sources": [
+    {
+      "label": "Rekap Dika",
+      "url": "https://docs.google.com/spreadsheets/d/1G0PU1abu2qhmv1uKy1GxeokDfMCoDpLZ7zl-8lkm3M8/edit?gid=1464291927",
+      "tab": "Jadwal Jaga"
+    },
+    {
+      "label": "Jaga Ikutan",
+      "url": "https://docs.google.com/spreadsheets/d/1gU8cHrBCn6_WEZhGUV-AesKIwYEmAGDwd8OZ4zcnNUw/edit?gid=939601888",
+      "tab": "Jadwal Jaga"
+    },
+    {
+      "label": "Jaga 1",
+      "url": "https://docs.google.com/spreadsheets/d/1STDPfWQx9-H0BMfm3sSo92OcENQIslrYP0bhGunIvdw/edit?gid=1234217768",
+      "tab": "Jaga"
+    },
+    {
+      "label": "Jaga 2 · Astera",
+      "url": "https://docs.google.com/spreadsheets/d/1UblN41KavpQkOXWzuE0R4b1F5YtaNwhcoOkCH7uZY1o/edit?gid=1760020153",
+      "tab": "Astera Jaga 2 Season Finale"
+    },
+    {
+      "label": "Jaga 3",
+      "url": "https://docs.google.com/spreadsheets/d/1SWlHytu5wMccqKkZ0FBTq87y2GxxrHpcW0117E2XPi8/edit?gid=316870973",
+      "tab": "TOD 6"
+    },
+    {
+      "label": "Tahap 1 FIX",
+      "url": "https://docs.google.com/spreadsheets/d/1_jhS--bOB9EZVtNOx5hpEWBAfc0Hw_XnZWQheULzZmQ/edit?gid=375179441",
+      "tab": "Jadwal (FIX)"
+    },
+    {
+      "label": "COW",
+      "url": "https://docs.google.com/spreadsheets/d/1iHN3ahJiPMAEOBOWUKGBfiVzu0c9kHYbATo9cb5SONo/edit?gid=1895255254",
+      "tab": "Sheet1"
+    },
+    {
+      "label": "IMET",
+      "url": "https://docs.google.com/spreadsheets/d/1FpP3xypVutRMrlzjYpOEUkuT7I2-xlngF22EsxqkOBk/edit?gid=1373728420",
+      "tab": "Jadwal EDIT Mandiri"
+    },
+    {
+      "label": "Kontak & panggilan",
+      "url": "https://docs.google.com/spreadsheets/d/1A_xrnqPa-LSlvX5giV-VycOT5uS8JVDfUdQLSMOracs/edit?gid=0",
+      "tab": "Sheet1"
+    }
+  ]
+}
